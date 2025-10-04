@@ -1,0 +1,39 @@
+:root{
+  --primary:#073763; --primary-dark:#052f54;
+  --accent:#0b5fa5; --danger:#c0392b; --green:#27ae60;
+  --bg:#f3f6fb; --text:#0f172a;
+}
+*{box-sizing:border-box;font-family:Inter,Segoe UI,Arial,Helvetica,sans-serif}
+body{margin:0;background:var(--bg);color:var(--text)}
+h1,h2{color:#0b3d7a;text-align:center}
+
+.navbar,.topbar{display:flex;justify-content:space-between;align-items:center;padding:14px 20px;background:var(--primary);color:#fff}
+.navbar a,.topbar a{color:#fff;text-decoration:none;margin:0 10px}
+.navbar a.danger,.topbar a.danger{background:var(--danger);padding:6px 10px;border-radius:8px}
+
+.hero{padding:80px 20px;text-align:center;background:linear-gradient(180deg,#0b3d7a 0%, #0b3d7a 1px, transparent 1px) top, radial-gradient(1000px 600px at 50% -20%, #0b3d7a1a, transparent 60%)}
+.hero h1{margin:0 0 8px;color:#0b3d7a}
+.hero .cta{margin-top:16px}
+.footer{text-align:center;padding:20px;background:var(--primary);color:#fff;margin-top:60px}
+
+.card{max-width:760px;margin:20px auto;background:#fff;border-radius:14px;box-shadow:0 10px 30px rgba(2,6,23,.1);padding:18px}
+.form label{display:block;margin:8px 0 4px}
+.form input{width:100%;padding:10px 12px;border:1px solid #d1d5db;border-radius:10px;margin-bottom:10px}
+.form.inline{display:flex;gap:10px;align-items:flex-end}
+.form.inline input{width:auto}
+
+.btn{background:var(--primary);color:#fff;border:none;border-radius:10px;padding:10px 18px;cursor:pointer;font-weight:600}
+.btn:hover{background:var(--primary-dark)}
+.btn.outline{background:transparent;border:2px solid var(--primary);color:var(--primary)}
+.btn.danger{background:var(--danger)}
+.btn.success{background:var(--green)}
+
+.landing .btn{margin:0 8px}
+
+table{width:85%;margin:20px auto;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 10px 30px rgba(2,6,23,.06)}
+th,td{padding:14px 16px;border-bottom:1px solid #e5e7eb;text-align:left}
+th{background:var(--primary);color:#fff}
+tr:nth-child(even){background:#f9fbff}
+
+.msg{max-width:760px;margin:10px auto;text-align:center;color:#555}
+.msg.success{background:#e9f9ee;border-left:4px solid var(--green);padding:10px;border-radius:8px}
